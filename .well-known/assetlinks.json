@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.roncadeveloper.sequenzaesatta",
+      "sha256_cert_fingerprints": ["AA:33:F0:52:27:61:AB:21:AF:47:A1:21:C2:8A:9D:31:62:7F:76:E5:CE:8F:F9:0E:40:34:06:51:B7:FC:D5:07"]
+    }
+  }
+]
